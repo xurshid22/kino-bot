@@ -73,3 +73,16 @@ DB_PATH=kino_bot.db
 - **pydantic-settings** — Konfiguratsiya boshqaruvi
 - **FSM** — Holat mashinasi (kino qo'shish, reklama)
 - **Routerlar** — Modul handler tizimi
+
+## 🚀 Render deploy
+
+Bu loyiha Render.com ga oddiygina deploy qilinishi mumkin. Render uchun qo'shimcha fayl `render.yaml` va `Procfile` mavjud.
+
+1. GitHub repozitoriyani Render boshqaruv paneliga ulang.
+2. `main.py` avtomatik ravishda `PORT` muhit o'zgaruvchisidan foydalanadi.
+3. Render servisida quyidagicha sozlang:
+   - **Build Command:** `pip install --upgrade pip && pip install -r requirements.txt`
+   - **Start Command:** `python main.py`
+   - **Environment Variables:** `BOT_TOKEN`, `ADMIN_IDS`, `DB_PATH=kino_bot.db`
+
+Agar Blueprint tanlanayotgan bo'lsa, `render.yaml` fayli yordamida servis sozlamasi avtomatik aniqlanadi.

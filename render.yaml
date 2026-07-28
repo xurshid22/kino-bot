@@ -7,8 +7,10 @@ services:
     startCommand: "python main.py"
     envVars:
       - key: BOT_TOKEN
+        value: ""
         sync: false
       - key: ADMIN_IDS
+        value: ""
         sync: false
       - key: DB_PATH
         value: kino_bot.db
